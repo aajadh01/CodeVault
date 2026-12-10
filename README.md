@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/aajadh01/CodeVault/tree/master/0209-minimum-size-subarray-sum) |
+| [0374-guess-number-higher-or-lower](https://github.com/aajadh01/DSA_LEETCODE/tree/master/0374-guess-number-higher-or-lower) |
 | [1201-ugly-number-iii](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -626,4 +627,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2301-match-substring-after-replacement) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/aajadh01/DSA_LEETCODE/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
