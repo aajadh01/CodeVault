@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2938-separate-black-and-white-balls](https://github.com/aajadh01/CodeVault/tree/master/2938-separate-black-and-white-balls) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aajadh01/CodeVault/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
