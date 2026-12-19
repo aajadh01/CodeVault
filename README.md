@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1872-stone-game-viii](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1872-stone-game-viii) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aajadh01/CodeVault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0870-advantage-shuffle](https://github.com/aajadh01/DSA_LEETCODE/tree/master/0870-advantage-shuffle) |
 | [1754-largest-merge-of-two-strings](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1754-largest-merge-of-two-strings) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aajadh01/CodeVault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2592-maximize-greatness-of-an-array](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2592-maximize-greatness-of-an-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aajadh01/CodeVault/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aajadh01/CodeVault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2182-construct-string-with-repeat-limit](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2182-construct-string-with-repeat-limit) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2213-longest-substring-of-one-repeating-character) |
