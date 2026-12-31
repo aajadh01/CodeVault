@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/aajadh01/DSA_LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aajadh01/DSA_LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aajadh01/DSA_LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
